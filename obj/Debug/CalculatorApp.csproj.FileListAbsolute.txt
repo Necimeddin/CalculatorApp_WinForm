@@ -1,0 +1,11 @@
+C:\Visual tasks\Calculatorr\bin\Debug\Calculatorr.exe.config
+C:\Visual tasks\Calculatorr\bin\Debug\Calculatorr.exe
+C:\Visual tasks\Calculatorr\bin\Debug\Calculatorr.pdb
+C:\Visual tasks\Calculatorr\obj\Debug\CalculatorApp.csproj.AssemblyReference.cache
+C:\Visual tasks\Calculatorr\obj\Debug\Calculatorr.Form1.resources
+C:\Visual tasks\Calculatorr\obj\Debug\Calculatorr.Properties.Resources.resources
+C:\Visual tasks\Calculatorr\obj\Debug\CalculatorApp.csproj.GenerateResource.cache
+C:\Visual tasks\Calculatorr\obj\Debug\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Visual tasks\Calculatorr\obj\Debug\Calculatorr.exe
+C:\Visual tasks\Calculatorr\obj\Debug\Calculatorr.pdb
+C:\Visual tasks\Calculatorr\obj\Debug\Calculatorr.exe.config
